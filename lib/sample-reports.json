@@ -1,0 +1,574 @@
+[
+ {
+  "name": "OnDeck",
+  "found": true,
+  "legal_name": "On Deck Capital, Inc.",
+  "website": "https://www.ondeck.com",
+  "kind": "loan_lender",
+  "factor": null,
+  "term_months": {
+   "low": null,
+   "high": 24,
+   "source": "https://www.ondeck.com/short-term-loans"
+  },
+  "facts": [
+   {
+    "topic": "products",
+    "claim": "OnDeck offers term loans and lines of credit. Loans may be issued by an OnDeck company or by Celtic Bank, and the loan agreement names the lender.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/short-term-loans"
+    ],
+    "as_of": "2026"
+   },
+   {
+    "topic": "products",
+    "claim": "The OnDeck service is run by On Deck Capital, Inc., ODK Capital, LLC and affiliates using the OnDeck brand.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/terms"
+    ],
+    "as_of": "June 3, 2026"
+   },
+   {
+    "topic": "pricing",
+    "claim": "Average rates were 53.2% APR on term loans and 59.8% APR on lines of credit, for loans originated in the half-year ending June 30, 2026.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/short-term-loans"
+    ],
+    "as_of": "June 30, 2026"
+   },
+   {
+    "topic": "pricing",
+    "claim": "LendingTree lists a 4.00% origination fee on term loans.",
+    "basis": "review",
+    "sources": [
+     "https://www.lendingtree.com/business/reviews/ondeck/"
+    ],
+    "as_of": "2025 review with 2026 disclosures"
+   },
+   {
+    "topic": "amounts",
+    "claim": "Term loans run from $5,000 to $400,000 and credit lines from $6,000 to $200,000. The $400,000 size is only for select customers with strong credit and enough verified monthly revenue.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/short-term-loans"
+    ],
+    "as_of": "2026"
+   },
+   {
+    "topic": "amounts",
+    "claim": "The average term loan was $54,649 in 2019.",
+    "basis": "official",
+    "sources": [
+     "https://sec.gov/Archives/edgar/data/1420811/000142081120000035/ondk-20191231x10kfinal.htm"
+    ],
+    "as_of": "2019"
+   },
+   {
+    "topic": "term",
+    "claim": "Term loans run up to 24 months. Lines of credit repay over 12, 18 or 24 months.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/short-term-loans"
+    ],
+    "as_of": "2026"
+   },
+   {
+    "topic": "term",
+    "claim": "In 2019, original term loan lengths ranged from 3 to 36 months.",
+    "basis": "official",
+    "sources": [
+     "https://sec.gov/Archives/edgar/data/1420811/000142081120000035/ondk-20191231x10kfinal.htm"
+    ],
+    "as_of": "2019"
+   },
+   {
+    "topic": "payment",
+    "claim": "OnDeck deducts payments from the business bank account daily, weekly or monthly, depending on the funding type.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/faqs"
+    ],
+    "as_of": "2026"
+   },
+   {
+    "topic": "payment",
+    "claim": "Term loan payments are due daily or weekly. Line of credit payments are due weekly or monthly.",
+    "basis": "review",
+    "sources": [
+     "https://www.lendingtree.com/business/reviews/ondeck/"
+    ],
+    "as_of": "2025 review with 2026 disclosures"
+   },
+   {
+    "topic": "payment",
+    "claim": "In its 2019 annual report, OnDeck said term loans were collected by fixed, automatic ACH, daily or weekly.",
+    "basis": "official",
+    "sources": [
+     "https://sec.gov/Archives/edgar/data/1420811/000142081120000035/ondk-20191231x10kfinal.htm"
+    ],
+    "as_of": "2019"
+   },
+   {
+    "topic": "requirements",
+    "claim": "Minimums are 1 year in business, $100,000 annual revenue, a 625 personal FICO score and a business checking account. OnDeck does not lend in North Dakota.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/short-term-loans"
+    ],
+    "as_of": "2026"
+   },
+   {
+    "topic": "early_payoff",
+    "claim": "A borrower who pays off a term loan early may still owe a portion of the unpaid interest. The loan agreement gives the percentage.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/faqs"
+    ],
+    "as_of": "2026"
+   },
+   {
+    "topic": "stacking",
+    "claim": "OnDeck says it is opposed to stacking, has an anti-stacking policy, and discourages borrowers from stacking another loan on top of an OnDeck loan. This is a blog post, not contract wording.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/resources/loan-stacking-bad-business"
+    ],
+    "as_of": "October 12, 2015"
+   },
+   {
+    "topic": "renewals",
+    "claim": "A borrower may be eligible for more funding after six months of repayment or once 40% of the term loan is paid down, whichever comes first.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/faqs"
+    ],
+    "as_of": "2026"
+   },
+   {
+    "topic": "renewals",
+    "claim": "Visa's partner page says an additional loan is available once the current loan is 50% paid down, and that outstanding interest on the current loan is then forgiven.",
+    "basis": "review",
+    "sources": [
+     "https://usa.visa.com/run-your-business/small-business-tools/partners/ondeck.html"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "renewals",
+    "claim": "Repeat customers made up 53% of term loan originations in 2019. About 30% of renewal volume that year was rolled-over balance and the rest was new borrowing.",
+    "basis": "official",
+    "sources": [
+     "https://sec.gov/Archives/edgar/data/1420811/000142081120000035/ondk-20191231x10kfinal.htm"
+    ],
+    "as_of": "2019"
+   },
+   {
+    "topic": "security",
+    "claim": "OnDeck secures term loans with a general lien on the assets of the business and a personal guarantee. It says it does not take guarantors' personal assets as collateral.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/faqs"
+    ],
+    "as_of": "2026"
+   },
+   {
+    "topic": "security",
+    "claim": "After payoff the borrower must email a written request to have the UCC filing released.",
+    "basis": "lender",
+    "sources": [
+     "https://www.ondeck.com/faqs"
+    ],
+    "as_of": "2026"
+   },
+   {
+    "topic": "security",
+    "claim": "A 2019 OnDeck financing agreement defines Corporation Service Company as the UCC Agent, able to act as secured-party representative. That suggests a filing may show this name instead of OnDeck, but no actual merchant filing was seen.",
+    "basis": "official",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/1420811/000142081119000086/a3311910-qxexhibit104.htm"
+    ],
+    "as_of": "2019"
+   },
+   {
+    "topic": "default",
+    "claim": "One of OnDeck's financing agreements treats a loan as defaulted when it is charged off or its missed payment factor passes 60 for daily pay, 12 for weekly pay or 3 for monthly pay.",
+    "basis": "official",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/1529864/000095017025022244/enva-ex10_42.htm"
+    ],
+    "as_of": "November 18, 2024"
+   },
+   {
+    "topic": "legal",
+    "claim": "ODK Capital, LLC filed more than 120 debt collection suits in about six months, many in Southern California, for breach of contract against businesses and breach of guaranty against owners. The most common outcome appeared to be default judgment.",
+    "basis": "review",
+    "sources": [
+     "https://news.trellis.law/lawsuit-blitz-by-online-small-business-lender-reveals-pattern-in-southern-california/"
+    ],
+    "as_of": "May 18, 2026"
+   }
+  ],
+  "not_found": [
+   "Factor rates. OnDeck quotes APR.",
+   "The shortest term OnDeck offers today.",
+   "The exact wording of its debits on a bank statement, beyond the name supplied with this request.",
+   "Contract wording on stacking, and whether OnDeck will lend behind an existing funder or in which position.",
+   "The secured party name on an actual UCC filing against a merchant.",
+   "Whether it uses confessions of judgment.",
+   "The contract's default triggers and remedies.",
+   "Any regulator action or settlement over its lending to small businesses. None turned up in a limited search, which does not prove there are none."
+  ],
+  "summary": "OnDeck is an online small business lender owned by Enova. It makes term loans and lines of credit, and no sign was found that it buys future receivables. Its term loans carry a general lien on business assets and a personal guarantee, so anyone funding the same merchant should expect a secured lender to be there already.",
+  "on_stacking": "discourages",
+  "pattern": [
+   "Fixed ACH debits, daily or weekly, point to a term loan. Weekly or monthly debits can be a line of credit.",
+   "Payments are fixed amounts, so they should not move with sales.",
+   "A new OnDeck deposit after about six months of payments, or once 40% is paid down, may be a renewal.",
+   "Renewals can roll an old balance into the new loan, so the deposit may be smaller than the new loan."
+  ],
+  "funding_behind_them": [
+   "Treat OnDeck as a loan: count the full fixed payment as debt service, even in slow months.",
+   "Assume a general lien on business assets and search UCC records before funding. Check filings under Corporation Service Company as well as OnDeck and ODK Capital.",
+   "Read the merchant's loan agreement before going behind OnDeck. It opposes stacking publicly, but its contract wording was not found.",
+   "Before paying OnDeck off, get a payoff letter. Part of the unpaid interest may still be owed.",
+   "Ask whether a renewal is planned. A merchant past six months or 40% paid down may be able to borrow more from OnDeck."
+  ],
+  "sources": [
+   {
+    "url": "https://www.ondeck.com/short-term-loans",
+    "title": "OnDeck short term loans"
+   },
+   {
+    "url": "https://www.ondeck.com/terms",
+    "title": "OnDeck terms, updated and effective June 3, 2026"
+   },
+   {
+    "url": "https://www.lendingtree.com/business/reviews/ondeck/",
+    "title": "OnDeck Business Loans Review | LendingTree"
+   },
+   {
+    "url": "https://sec.gov/Archives/edgar/data/1420811/000142081120000035/ondk-20191231x10kfinal.htm",
+    "title": "On Deck Capital 10-K for 2019"
+   },
+   {
+    "url": "https://www.ondeck.com/faqs",
+    "title": "FAQs | OnDeck"
+   },
+   {
+    "url": "https://www.ondeck.com/resources/loan-stacking-bad-business",
+    "title": "Loan Stacking is Bad for Your Business"
+   },
+   {
+    "url": "https://usa.visa.com/run-your-business/small-business-tools/partners/ondeck.html",
+    "title": "Visa partner page: OnDeck"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/1420811/000142081119000086/a3311910-qxexhibit104.htm",
+    "title": "On Deck Capital 10-Q 2019 exhibit 10.4"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/1529864/000095017025022244/enva-ex10_42.htm",
+    "title": "Enova EX-10.42: Receivable Assets of OnDeck credit agreement"
+   },
+   {
+    "url": "https://news.trellis.law/lawsuit-blitz-by-online-small-business-lender-reveals-pattern-in-southern-california/",
+    "title": "Lawsuit Blitz by Online Small-Business Lender Reveals Pattern in Southern California"
+   }
+  ],
+  "dropped": 0,
+  "researchedOn": "2026-12-23",
+  "model": "claude-opus-5-6"
+ },
+ {
+  "name": "Forward Financing",
+  "found": true,
+  "legal_name": "Forward Financing LLC",
+  "website": "https://www.forwardfinancing.com/",
+  "kind": "both",
+  "factor": {
+   "low": 1.39,
+   "high": 1.39,
+   "source": "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm",
+   "basis": "contract"
+  },
+  "term_months": {
+   "low": 3,
+   "high": 18,
+   "source": "https://www.forwardfinancing.com/our-products/"
+  },
+  "facts": [
+   {
+    "topic": "products",
+    "claim": "Sells two products: revenue-based financing, which is a purchase of future revenue, and business loans with precomputed interest.",
+    "basis": "lender",
+    "sources": [
+     "https://www.forwardfinancing.com/our-products/"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "products",
+    "claim": "Lists business loans in 14 states only: AL, HI, ID, IN, IA, LA, MS, MO, NH, SC, TX, UT, WI and WY.",
+    "basis": "lender",
+    "sources": [
+     "https://www.forwardfinancing.com/our-products/"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "amounts",
+    "claim": "Funds $5,000 to $500,000.",
+    "basis": "lender",
+    "sources": [
+     "https://www.forwardfinancing.com/our-products/"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "term",
+    "claim": "Typical term is 3 to 18 months for both products.",
+    "basis": "lender",
+    "sources": [
+     "https://www.forwardfinancing.com/our-products/"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "pricing",
+    "claim": "In one filed contract (FullPAC, Inc.) it paid $100,000 for $139,000 of future receipts, a factor of 1.39.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "pricing",
+    "claim": "The same contract took a $3,000 origination fee from the advance, so the merchant received $97,000. Other fees: $95 for a wire, $35 per returned ACH and $2,500 for a blocked account.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "pricing",
+    "claim": "Origination fees run from $495 to $2,995 depending on advance size. Factor rates are not disclosed.",
+    "basis": "review",
+    "sources": [
+     "https://www.nerdwallet.com/reviews/small-business/forward-financing"
+    ],
+    "as_of": "2025-12-17"
+   },
+   {
+    "topic": "payment",
+    "claim": "Debits the merchant's bank account automatically, daily or weekly.",
+    "basis": "lender",
+    "sources": [
+     "https://www.forwardfinancing.com/our-products/"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "payment",
+    "claim": "The filed contract set a weekly ACH of $3,475, estimated as 3% of monthly receipts. At that rate $139,000 takes 40 weekly payments.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "payment",
+    "claim": "After two missed weekly payments in a row, the filed contract switches to daily debits, splitting each weekly amount into five.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "payment",
+    "claim": "The merchant can ask for a lower weekly amount based on 30 days of bank statements. Each adjustment lasts 14 days unless updated statements are sent.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "requirements",
+    "claim": "Typically asks for 1 year in business, $10,000 in monthly revenue and a 500 credit score. It says exceptions are rare.",
+    "basis": "lender",
+    "sources": [
+     "https://www.forwardfinancing.com/about-us/faqs/"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "early_payoff",
+    "claim": "Says merchants can pay off at any time with no extra charge, and that it may offer an early payoff discount subject to restrictions.",
+    "basis": "lender",
+    "sources": [
+     "https://www.forwardfinancing.com/about-us/faqs/"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "stacking",
+    "claim": "The filed contract makes the merchant state that it has disclosed every active obligation that sold, pledged or encumbered its future receipts. No ban on a later sale to another funder was found in the sections read, but the end of the document was not read.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "stacking",
+    "claim": "If taking its money breaches another agreement, the filed contract requires the merchant to fix that breach within 24 hours of funding. Merchant and principal also indemnify Forward Financing against claims by the other party.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "stacking",
+    "claim": "It funded FullPAC on March 10, 2026 while the merchant already had a February 2026 receivables sale to Pristine Capital Partners and Stripe Capital loans open.",
+    "basis": "official",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226044320/form1-sa.htm"
+    ],
+    "as_of": "2026-06-30"
+   },
+   {
+    "topic": "renewals",
+    "claim": "Renewal is generally possible after about half of the original balance is paid, if payment performance is satisfactory.",
+    "basis": "lender",
+    "sources": [
+     "https://www.forwardfinancing.com/about-us/faqs/"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "security",
+    "claim": "The filed contract authorizes a UCC financing statement and describes the deal as a true sale of future receipts.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "security",
+    "claim": "The principal's guarantee in the filed contract covers conduct: diverting deposits, blocking the account, withholding or falsifying information, and selling the business without following the contract.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "security",
+    "claim": "Says its approvals never require confessions of judgment, landlord waivers or site inspections.",
+    "basis": "lender",
+    "sources": [
+     "https://www.forwardfinancing.com/isos/"
+    ],
+    "as_of": null
+   },
+   {
+    "topic": "default",
+    "claim": "On breach, the filed contract lets it seek the uncollected receipts plus fees and enforcement costs, including attorneys' fees. Disputes go to arbitration under Massachusetts law.",
+    "basis": "contract",
+    "sources": [
+     "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm"
+    ],
+    "as_of": "2026-03-10"
+   },
+   {
+    "topic": "legal",
+    "claim": "Forward Financing sued Protection Legal Group and Corporate Bailout in federal court (1:16-cv-12406), alleging they led merchants to stop paying it. The article reports no outcome.",
+    "basis": "interested",
+    "sources": [
+     "https://getoutofdebt.org/100509/forward-financing-makes-life-spicy-business-debt-restructuring"
+    ],
+    "as_of": "2016"
+   },
+   {
+    "topic": "legal",
+    "claim": "It sued Moss Supermarket LLC and an individual for breach of contract in Massachusetts federal court (16-11804), over a $135,000 payment for a share of daily receipts. The outcome was not confirmed in this research.",
+    "basis": "official",
+    "sources": [
+     "https://leagle.com/decision/infdco20180402c43"
+    ],
+    "as_of": "2018-03-29"
+   }
+  ],
+  "not_found": [
+   "A published factor rate range. The 1.39 shown comes from one contract.",
+   "The exact bank statement wording of its debits, and whether it uses card splits.",
+   "Which positions it accepts, and any limit on the number of open advances.",
+   "A stated policy on merchants adding another advance after it funds.",
+   "The secured party name it uses on UCC filings.",
+   "Any regulator action or settlement against it, and the outcomes of the two lawsuits listed.",
+   "Security and guarantee terms for its business loans."
+  ],
+  "summary": "Forward Financing is a Boston funder that mainly buys future revenue and also makes business loans in 14 states. One 2026 contract filed with the SEC shows a 1.39 factor and a fixed weekly ACH. It was funded while another receivables sale was already open, so its debit does not prove it is in first position.",
+  "on_stacking": "unknown",
+  "pattern": [
+   "Look for equal weekly or daily ACH debits. The filed $100,000 deal paid $3,475 a week.",
+   "A move from one weekly debit to five smaller daily debits can follow two missed weekly payments.",
+   "A lower debit that lasts about two weeks can be an approved adjustment for falling revenue.",
+   "The deposit can be smaller than the advance because the origination fee is taken out first.",
+   "A new deposit may be a renewal, which generally opens after about half the balance is paid."
+  ],
+  "funding_behind_them": [
+   "Ask for the contract and a payoff letter. The product may be a receivables purchase or a loan, and the terms differ.",
+   "Run a UCC search and ask about every other funder. It has funded a merchant that already had other advances open.",
+   "If you plan to pay it off, ask for the early payoff figure in writing. It says a discount may be offered.",
+   "Do not read the lack of a stacking ban in one contract as consent. The receipts are already sold to it, so check the merchant's own agreement.",
+   "Check whether the merchant is near half paid. A renewal could add new Forward Financing debits beside yours."
+  ],
+  "sources": [
+   {
+    "url": "https://www.forwardfinancing.com/our-products/",
+    "title": "Flexible Financing Solutions"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226025452/ex6-23.htm",
+    "title": "FullPAC, Inc. Form 1-K exhibit 6.23: Future Receipts Sale Agreement"
+   },
+   {
+    "url": "https://www.nerdwallet.com/reviews/small-business/forward-financing",
+    "title": "NerdWallet: Forward Financing review"
+   },
+   {
+    "url": "https://www.forwardfinancing.com/about-us/faqs/",
+    "title": "Forward Financing FAQs"
+   },
+   {
+    "url": "https://www.sec.gov/Archives/edgar/data/0002076148/000149315226044320/form1-sa.htm",
+    "title": "FullPAC, Inc. Form 1-SA FY2026"
+   },
+   {
+    "url": "https://www.forwardfinancing.com/isos/",
+    "title": "Forward Financing: ISOs"
+   },
+   {
+    "url": "https://getoutofdebt.org/100509/forward-financing-makes-life-spicy-business-debt-restructuring",
+    "title": "Forward Financing Makes Life Spicy in Business Debt Restructuring"
+   },
+   {
+    "url": "https://leagle.com/decision/infdco20180402c43",
+    "title": "FORWARD FINANCING LLC v. MOSS SUPERMARKET LLC"
+   }
+  ],
+  "dropped": 0,
+  "researchedOn": "2026-12-23",
+  "model": "claude-opus-5-6"
+ }
+]
